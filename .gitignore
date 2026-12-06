@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Ejecutables y compilaciones
+build/
+dist/
+*.exe
+*.spec
+
+# Editores
+.vscode/
+.idea/
+
+# Variables de entorno
+.env
+.env.*
+
+# Pruebas
+.pytest_cache/
+.coverage
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
